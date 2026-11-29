@@ -29,7 +29,6 @@
 | [**artisan-store**](https://github.com/JoaoAccioly-br/artisan-store) *(WIP)* | Single-tenant management system & online storefront featuring an **OpenAPI spec-first Go API** (`chi`, `sqlc`, `pgx`, `goose`, JWT rotating refresh tokens, S3/MinIO, Testcontainers, ADRs), alongside planned Wails v2 + Vue 3 KDS and Nuxt 3 storefront. | `Go` `PostgreSQL` `OpenAPI` `Docker` `Vue 3` `Nuxt 3` |
 | [**price-tracker**](https://github.com/JoaoAccioly-br/price-tracker) | Smart e-commerce price tracker (`<80 MB` RAM) with **Google Gemini AI** link discovery & self-healing links, official Mercado Livre & Shopee APIs, Chrome/Edge Manifest V3 extension, fake-deal statistical detection, Telegram alerts, and 99 automated tests. | `Python` `FastAPI` `PostgreSQL` `Gemini AI` `Docker` `Pytest` |
 | [**animations-ascii**](https://github.com/JoaoAccioly-br/animations-ascii) | Collection of **zero-dependency 3D TrueColor ASCII animations** in pure Python paired with interactive 60 FPS **HTML5 Canvas** versions — featuring an analytical z-buffer, Fresnel lighting, and procedural 3D scenes (*Saturn Cosmos, Bioluminescent Jellyfish, Sakura Moonlight, Tulip Bouquet*). | `Python` `HTML5 Canvas` `JavaScript` `3D Math` |
-| [**clone-tabnews**](https://github.com/JoaoAccioly-br/clone-tabnews) | End-to-end full-stack implementation of TabNews built with clean engineering practices, PostgreSQL migrations, Dockerized services, and automated integration tests. | `Next.js` `React` `PostgreSQL` `Docker` `Jest` |
 
 ---
 
